@@ -1,4 +1,4 @@
-#Ts'ehetso Thabisi
+# Tsehetso Thabisi
 
 I'm a Final-Year IT (Software Development) Student in South Africa specializing in Power BI, Data Modeling, and Business Intelligence to turn messy operational data into clear, actionable business outcomes.
 
