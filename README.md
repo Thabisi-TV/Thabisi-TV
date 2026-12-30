@@ -1,1 +1,1 @@
-# Tsehetso-Thabisi
+# Thabisi-TV
