@@ -19,5 +19,4 @@ I'm a Final-Year IT (Software Development) Student in South Africa specializing 
 
 📌Connect With Me
 
-• LinkedIn: linkedin.com
-• Location: South Africa
+• LinkedIn: https://www.linkedin.com/in/tsehetso-thabisi
